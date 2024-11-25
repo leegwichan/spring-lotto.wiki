@@ -1,0 +1,1 @@
+해당 오류는 applicationContext가 Spring에서 초기화되기 전에 extensions() 메서드에서 접근되기 때문입니다. 이 문제는 extensions()가 실행되는 시점이 Spring의 컨텍스트 초기화보다 앞서기 때문에 발생합니다.
